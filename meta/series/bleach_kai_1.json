@@ -1,0 +1,1079 @@
+{
+  "meta": {
+    "id": "bleach_kai_1",
+    "type": "series",
+    "name": "Bleach Kai (Sub ES)",
+    "poster": "https://archive.org/services/img/fwn-f-bleach-kai-bdrip-1080p-sub-es-es",
+    "description": "Bleach Kai 1080p Sub ES — 178 episodios ordenados.",
+    "videos": [
+      {
+        "id": "bleach_kai_1:1:1",
+        "title": "Episodio 001",
+        "season": 1,
+        "episode": 1
+      },
+      {
+        "id": "bleach_kai_1:1:2",
+        "title": "Episodio 002",
+        "season": 1,
+        "episode": 2
+      },
+      {
+        "id": "bleach_kai_1:1:3",
+        "title": "Episodio 003",
+        "season": 1,
+        "episode": 3
+      },
+      {
+        "id": "bleach_kai_1:1:4",
+        "title": "Episodio 004",
+        "season": 1,
+        "episode": 4
+      },
+      {
+        "id": "bleach_kai_1:1:5",
+        "title": "Episodio 005",
+        "season": 1,
+        "episode": 5
+      },
+      {
+        "id": "bleach_kai_1:1:6",
+        "title": "Episodio 006",
+        "season": 1,
+        "episode": 6
+      },
+      {
+        "id": "bleach_kai_1:1:7",
+        "title": "Episodio 007",
+        "season": 1,
+        "episode": 7
+      },
+      {
+        "id": "bleach_kai_1:1:8",
+        "title": "Episodio 008",
+        "season": 1,
+        "episode": 8
+      },
+      {
+        "id": "bleach_kai_1:1:9",
+        "title": "Episodio 009",
+        "season": 1,
+        "episode": 9
+      },
+      {
+        "id": "bleach_kai_1:1:10",
+        "title": "Episodio 010",
+        "season": 1,
+        "episode": 10
+      },
+      {
+        "id": "bleach_kai_1:1:11",
+        "title": "Episodio 011",
+        "season": 1,
+        "episode": 11
+      },
+      {
+        "id": "bleach_kai_1:1:12",
+        "title": "Episodio 012",
+        "season": 1,
+        "episode": 12
+      },
+      {
+        "id": "bleach_kai_1:1:13",
+        "title": "Episodio 013",
+        "season": 1,
+        "episode": 13
+      },
+      {
+        "id": "bleach_kai_1:1:14",
+        "title": "Episodio 014",
+        "season": 1,
+        "episode": 14
+      },
+      {
+        "id": "bleach_kai_1:1:15",
+        "title": "Episodio 015",
+        "season": 1,
+        "episode": 15
+      },
+      {
+        "id": "bleach_kai_1:1:16",
+        "title": "Episodio 016",
+        "season": 1,
+        "episode": 16
+      },
+      {
+        "id": "bleach_kai_1:1:17",
+        "title": "Episodio 017",
+        "season": 1,
+        "episode": 17
+      },
+      {
+        "id": "bleach_kai_1:1:18",
+        "title": "Episodio 018",
+        "season": 1,
+        "episode": 18
+      },
+      {
+        "id": "bleach_kai_1:1:19",
+        "title": "Episodio 019",
+        "season": 1,
+        "episode": 19
+      },
+      {
+        "id": "bleach_kai_1:1:20",
+        "title": "Episodio 020",
+        "season": 1,
+        "episode": 20
+      },
+      {
+        "id": "bleach_kai_1:1:21",
+        "title": "Episodio 021",
+        "season": 1,
+        "episode": 21
+      },
+      {
+        "id": "bleach_kai_1:1:22",
+        "title": "Episodio 022",
+        "season": 1,
+        "episode": 22
+      },
+      {
+        "id": "bleach_kai_1:1:23",
+        "title": "Episodio 023",
+        "season": 1,
+        "episode": 23
+      },
+      {
+        "id": "bleach_kai_1:1:24",
+        "title": "Episodio 024",
+        "season": 1,
+        "episode": 24
+      },
+      {
+        "id": "bleach_kai_1:1:25",
+        "title": "Episodio 025",
+        "season": 1,
+        "episode": 25
+      },
+      {
+        "id": "bleach_kai_1:1:26",
+        "title": "Episodio 026",
+        "season": 1,
+        "episode": 26
+      },
+      {
+        "id": "bleach_kai_1:1:27",
+        "title": "Episodio 027",
+        "season": 1,
+        "episode": 27
+      },
+      {
+        "id": "bleach_kai_1:1:28",
+        "title": "Episodio 028",
+        "season": 1,
+        "episode": 28
+      },
+      {
+        "id": "bleach_kai_1:1:29",
+        "title": "Episodio 029",
+        "season": 1,
+        "episode": 29
+      },
+      {
+        "id": "bleach_kai_1:1:30",
+        "title": "Episodio 030",
+        "season": 1,
+        "episode": 30
+      },
+      {
+        "id": "bleach_kai_1:1:31",
+        "title": "Episodio 031",
+        "season": 1,
+        "episode": 31
+      },
+      {
+        "id": "bleach_kai_1:1:32",
+        "title": "Episodio 032",
+        "season": 1,
+        "episode": 32
+      },
+      {
+        "id": "bleach_kai_1:1:33",
+        "title": "Episodio 033",
+        "season": 1,
+        "episode": 33
+      },
+      {
+        "id": "bleach_kai_1:1:34",
+        "title": "Episodio 034",
+        "season": 1,
+        "episode": 34
+      },
+      {
+        "id": "bleach_kai_1:1:35",
+        "title": "Episodio 035",
+        "season": 1,
+        "episode": 35
+      },
+      {
+        "id": "bleach_kai_1:1:36",
+        "title": "Episodio 036",
+        "season": 1,
+        "episode": 36
+      },
+      {
+        "id": "bleach_kai_1:1:37",
+        "title": "Episodio 037",
+        "season": 1,
+        "episode": 37
+      },
+      {
+        "id": "bleach_kai_1:1:38",
+        "title": "Episodio 038",
+        "season": 1,
+        "episode": 38
+      },
+      {
+        "id": "bleach_kai_1:1:39",
+        "title": "Episodio 039",
+        "season": 1,
+        "episode": 39
+      },
+      {
+        "id": "bleach_kai_1:1:40",
+        "title": "Episodio 040",
+        "season": 1,
+        "episode": 40
+      },
+      {
+        "id": "bleach_kai_1:1:41",
+        "title": "Episodio 041",
+        "season": 1,
+        "episode": 41
+      },
+      {
+        "id": "bleach_kai_1:1:42",
+        "title": "Episodio 042",
+        "season": 1,
+        "episode": 42
+      },
+      {
+        "id": "bleach_kai_1:1:43",
+        "title": "Episodio 043",
+        "season": 1,
+        "episode": 43
+      },
+      {
+        "id": "bleach_kai_1:1:44",
+        "title": "Episodio 044",
+        "season": 1,
+        "episode": 44
+      },
+      {
+        "id": "bleach_kai_1:1:45",
+        "title": "Episodio 045",
+        "season": 1,
+        "episode": 45
+      },
+      {
+        "id": "bleach_kai_1:1:46",
+        "title": "Episodio 046",
+        "season": 1,
+        "episode": 46
+      },
+      {
+        "id": "bleach_kai_1:1:47",
+        "title": "Episodio 047",
+        "season": 1,
+        "episode": 47
+      },
+      {
+        "id": "bleach_kai_1:1:48",
+        "title": "Episodio 048",
+        "season": 1,
+        "episode": 48
+      },
+      {
+        "id": "bleach_kai_1:1:49",
+        "title": "Episodio 049",
+        "season": 1,
+        "episode": 49
+      },
+      {
+        "id": "bleach_kai_1:1:50",
+        "title": "Episodio 050",
+        "season": 1,
+        "episode": 50
+      },
+      {
+        "id": "bleach_kai_1:1:51",
+        "title": "Episodio 051",
+        "season": 1,
+        "episode": 51
+      },
+      {
+        "id": "bleach_kai_1:1:52",
+        "title": "Episodio 052",
+        "season": 1,
+        "episode": 52
+      },
+      {
+        "id": "bleach_kai_1:1:53",
+        "title": "Episodio 053",
+        "season": 1,
+        "episode": 53
+      },
+      {
+        "id": "bleach_kai_1:1:54",
+        "title": "Episodio 054",
+        "season": 1,
+        "episode": 54
+      },
+      {
+        "id": "bleach_kai_1:1:55",
+        "title": "Episodio 055",
+        "season": 1,
+        "episode": 55
+      },
+      {
+        "id": "bleach_kai_1:1:56",
+        "title": "Episodio 056",
+        "season": 1,
+        "episode": 56
+      },
+      {
+        "id": "bleach_kai_1:1:57",
+        "title": "Episodio 057",
+        "season": 1,
+        "episode": 57
+      },
+      {
+        "id": "bleach_kai_1:1:58",
+        "title": "Episodio 058",
+        "season": 1,
+        "episode": 58
+      },
+      {
+        "id": "bleach_kai_1:1:59",
+        "title": "Episodio 059",
+        "season": 1,
+        "episode": 59
+      },
+      {
+        "id": "bleach_kai_1:1:60",
+        "title": "Episodio 060",
+        "season": 1,
+        "episode": 60
+      },
+      {
+        "id": "bleach_kai_1:1:61",
+        "title": "Episodio 061",
+        "season": 1,
+        "episode": 61
+      },
+      {
+        "id": "bleach_kai_1:1:62",
+        "title": "Episodio 062",
+        "season": 1,
+        "episode": 62
+      },
+      {
+        "id": "bleach_kai_1:1:63",
+        "title": "Episodio 063",
+        "season": 1,
+        "episode": 63
+      },
+      {
+        "id": "bleach_kai_1:1:64",
+        "title": "Episodio 064",
+        "season": 1,
+        "episode": 64
+      },
+      {
+        "id": "bleach_kai_1:1:65",
+        "title": "Episodio 065",
+        "season": 1,
+        "episode": 65
+      },
+      {
+        "id": "bleach_kai_1:1:66",
+        "title": "Episodio 066",
+        "season": 1,
+        "episode": 66
+      },
+      {
+        "id": "bleach_kai_1:1:67",
+        "title": "Episodio 067",
+        "season": 1,
+        "episode": 67
+      },
+      {
+        "id": "bleach_kai_1:1:68",
+        "title": "Episodio 068",
+        "season": 1,
+        "episode": 68
+      },
+      {
+        "id": "bleach_kai_1:1:69",
+        "title": "Episodio 069",
+        "season": 1,
+        "episode": 69
+      },
+      {
+        "id": "bleach_kai_1:1:70",
+        "title": "Episodio 070",
+        "season": 1,
+        "episode": 70
+      },
+      {
+        "id": "bleach_kai_1:1:71",
+        "title": "Episodio 071",
+        "season": 1,
+        "episode": 71
+      },
+      {
+        "id": "bleach_kai_1:1:72",
+        "title": "Episodio 072",
+        "season": 1,
+        "episode": 72
+      },
+      {
+        "id": "bleach_kai_1:1:73",
+        "title": "Episodio 073",
+        "season": 1,
+        "episode": 73
+      },
+      {
+        "id": "bleach_kai_1:1:74",
+        "title": "Episodio 074",
+        "season": 1,
+        "episode": 74
+      },
+      {
+        "id": "bleach_kai_1:1:75",
+        "title": "Episodio 075",
+        "season": 1,
+        "episode": 75
+      },
+      {
+        "id": "bleach_kai_1:1:76",
+        "title": "Episodio 076",
+        "season": 1,
+        "episode": 76
+      },
+      {
+        "id": "bleach_kai_1:1:77",
+        "title": "Episodio 077",
+        "season": 1,
+        "episode": 77
+      },
+      {
+        "id": "bleach_kai_1:1:78",
+        "title": "Episodio 078",
+        "season": 1,
+        "episode": 78
+      },
+      {
+        "id": "bleach_kai_1:1:79",
+        "title": "Episodio 079",
+        "season": 1,
+        "episode": 79
+      },
+      {
+        "id": "bleach_kai_1:1:80",
+        "title": "Episodio 080",
+        "season": 1,
+        "episode": 80
+      },
+      {
+        "id": "bleach_kai_1:1:81",
+        "title": "Episodio 081",
+        "season": 1,
+        "episode": 81
+      },
+      {
+        "id": "bleach_kai_1:1:82",
+        "title": "Episodio 082",
+        "season": 1,
+        "episode": 82
+      },
+      {
+        "id": "bleach_kai_1:1:83",
+        "title": "Episodio 083",
+        "season": 1,
+        "episode": 83
+      },
+      {
+        "id": "bleach_kai_1:1:84",
+        "title": "Episodio 084",
+        "season": 1,
+        "episode": 84
+      },
+      {
+        "id": "bleach_kai_1:1:85",
+        "title": "Episodio 085",
+        "season": 1,
+        "episode": 85
+      },
+      {
+        "id": "bleach_kai_1:1:86",
+        "title": "Episodio 086",
+        "season": 1,
+        "episode": 86
+      },
+      {
+        "id": "bleach_kai_1:1:87",
+        "title": "Episodio 087",
+        "season": 1,
+        "episode": 87
+      },
+      {
+        "id": "bleach_kai_1:1:88",
+        "title": "Episodio 088",
+        "season": 1,
+        "episode": 88
+      },
+      {
+        "id": "bleach_kai_1:1:89",
+        "title": "Episodio 089",
+        "season": 1,
+        "episode": 89
+      },
+      {
+        "id": "bleach_kai_1:1:90",
+        "title": "Episodio 090",
+        "season": 1,
+        "episode": 90
+      },
+      {
+        "id": "bleach_kai_1:1:91",
+        "title": "Episodio 091",
+        "season": 1,
+        "episode": 91
+      },
+      {
+        "id": "bleach_kai_1:1:92",
+        "title": "Episodio 092",
+        "season": 1,
+        "episode": 92
+      },
+      {
+        "id": "bleach_kai_1:1:93",
+        "title": "Episodio 093",
+        "season": 1,
+        "episode": 93
+      },
+      {
+        "id": "bleach_kai_1:1:94",
+        "title": "Episodio 094",
+        "season": 1,
+        "episode": 94
+      },
+      {
+        "id": "bleach_kai_1:1:95",
+        "title": "Episodio 095",
+        "season": 1,
+        "episode": 95
+      },
+      {
+        "id": "bleach_kai_1:1:96",
+        "title": "Episodio 096",
+        "season": 1,
+        "episode": 96
+      },
+      {
+        "id": "bleach_kai_1:1:97",
+        "title": "Episodio 097",
+        "season": 1,
+        "episode": 97
+      },
+      {
+        "id": "bleach_kai_1:1:98",
+        "title": "Episodio 098",
+        "season": 1,
+        "episode": 98
+      },
+      {
+        "id": "bleach_kai_1:1:99",
+        "title": "Episodio 099",
+        "season": 1,
+        "episode": 99
+      },
+      {
+        "id": "bleach_kai_1:1:100",
+        "title": "Episodio 100",
+        "season": 1,
+        "episode": 100
+      },
+      {
+        "id": "bleach_kai_1:1:101",
+        "title": "Episodio 101",
+        "season": 1,
+        "episode": 101
+      },
+      {
+        "id": "bleach_kai_1:1:102",
+        "title": "Episodio 102",
+        "season": 1,
+        "episode": 102
+      },
+      {
+        "id": "bleach_kai_1:1:103",
+        "title": "Episodio 103",
+        "season": 1,
+        "episode": 103
+      },
+      {
+        "id": "bleach_kai_1:1:104",
+        "title": "Episodio 104",
+        "season": 1,
+        "episode": 104
+      },
+      {
+        "id": "bleach_kai_1:1:105",
+        "title": "Episodio 105",
+        "season": 1,
+        "episode": 105
+      },
+      {
+        "id": "bleach_kai_1:1:106",
+        "title": "Episodio 106",
+        "season": 1,
+        "episode": 106
+      },
+      {
+        "id": "bleach_kai_1:1:107",
+        "title": "Episodio 107",
+        "season": 1,
+        "episode": 107
+      },
+      {
+        "id": "bleach_kai_1:1:108",
+        "title": "Episodio 108",
+        "season": 1,
+        "episode": 108
+      },
+      {
+        "id": "bleach_kai_1:1:109",
+        "title": "Episodio 109",
+        "season": 1,
+        "episode": 109
+      },
+      {
+        "id": "bleach_kai_1:1:110",
+        "title": "Episodio 110",
+        "season": 1,
+        "episode": 110
+      },
+      {
+        "id": "bleach_kai_1:1:111",
+        "title": "Episodio 111",
+        "season": 1,
+        "episode": 111
+      },
+      {
+        "id": "bleach_kai_1:1:112",
+        "title": "Episodio 112",
+        "season": 1,
+        "episode": 112
+      },
+      {
+        "id": "bleach_kai_1:1:113",
+        "title": "Episodio 113",
+        "season": 1,
+        "episode": 113
+      },
+      {
+        "id": "bleach_kai_1:1:114",
+        "title": "Episodio 114",
+        "season": 1,
+        "episode": 114
+      },
+      {
+        "id": "bleach_kai_1:1:115",
+        "title": "Episodio 115",
+        "season": 1,
+        "episode": 115
+      },
+      {
+        "id": "bleach_kai_1:1:116",
+        "title": "Episodio 116",
+        "season": 1,
+        "episode": 116
+      },
+      {
+        "id": "bleach_kai_1:1:117",
+        "title": "Episodio 117",
+        "season": 1,
+        "episode": 117
+      },
+      {
+        "id": "bleach_kai_1:1:118",
+        "title": "Episodio 118",
+        "season": 1,
+        "episode": 118
+      },
+      {
+        "id": "bleach_kai_1:1:119",
+        "title": "Episodio 119",
+        "season": 1,
+        "episode": 119
+      },
+      {
+        "id": "bleach_kai_1:1:120",
+        "title": "Episodio 120",
+        "season": 1,
+        "episode": 120
+      },
+      {
+        "id": "bleach_kai_1:1:121",
+        "title": "Episodio 121",
+        "season": 1,
+        "episode": 121
+      },
+      {
+        "id": "bleach_kai_1:1:122",
+        "title": "Episodio 122",
+        "season": 1,
+        "episode": 122
+      },
+      {
+        "id": "bleach_kai_1:1:123",
+        "title": "Episodio 123",
+        "season": 1,
+        "episode": 123
+      },
+      {
+        "id": "bleach_kai_1:1:124",
+        "title": "Episodio 124",
+        "season": 1,
+        "episode": 124
+      },
+      {
+        "id": "bleach_kai_1:1:125",
+        "title": "Episodio 125",
+        "season": 1,
+        "episode": 125
+      },
+      {
+        "id": "bleach_kai_1:1:126",
+        "title": "Episodio 126",
+        "season": 1,
+        "episode": 126
+      },
+      {
+        "id": "bleach_kai_1:1:127",
+        "title": "Episodio 127",
+        "season": 1,
+        "episode": 127
+      },
+      {
+        "id": "bleach_kai_1:1:128",
+        "title": "Episodio 128",
+        "season": 1,
+        "episode": 128
+      },
+      {
+        "id": "bleach_kai_1:1:129",
+        "title": "Episodio 129",
+        "season": 1,
+        "episode": 129
+      },
+      {
+        "id": "bleach_kai_1:1:130",
+        "title": "Episodio 130",
+        "season": 1,
+        "episode": 130
+      },
+      {
+        "id": "bleach_kai_1:1:131",
+        "title": "Episodio 131",
+        "season": 1,
+        "episode": 131
+      },
+      {
+        "id": "bleach_kai_1:1:132",
+        "title": "Episodio 132",
+        "season": 1,
+        "episode": 132
+      },
+      {
+        "id": "bleach_kai_1:1:133",
+        "title": "Episodio 133",
+        "season": 1,
+        "episode": 133
+      },
+      {
+        "id": "bleach_kai_1:1:134",
+        "title": "Episodio 134",
+        "season": 1,
+        "episode": 134
+      },
+      {
+        "id": "bleach_kai_1:1:135",
+        "title": "Episodio 135",
+        "season": 1,
+        "episode": 135
+      },
+      {
+        "id": "bleach_kai_1:1:136",
+        "title": "Episodio 136",
+        "season": 1,
+        "episode": 136
+      },
+      {
+        "id": "bleach_kai_1:1:137",
+        "title": "Episodio 137",
+        "season": 1,
+        "episode": 137
+      },
+      {
+        "id": "bleach_kai_1:1:138",
+        "title": "Episodio 138",
+        "season": 1,
+        "episode": 138
+      },
+      {
+        "id": "bleach_kai_1:1:139",
+        "title": "Episodio 139",
+        "season": 1,
+        "episode": 139
+      },
+      {
+        "id": "bleach_kai_1:1:140",
+        "title": "Episodio 140",
+        "season": 1,
+        "episode": 140
+      },
+      {
+        "id": "bleach_kai_1:1:141",
+        "title": "Episodio 141",
+        "season": 1,
+        "episode": 141
+      },
+      {
+        "id": "bleach_kai_1:1:142",
+        "title": "Episodio 142",
+        "season": 1,
+        "episode": 142
+      },
+      {
+        "id": "bleach_kai_1:1:143",
+        "title": "Episodio 143",
+        "season": 1,
+        "episode": 143
+      },
+      {
+        "id": "bleach_kai_1:1:144",
+        "title": "Episodio 144",
+        "season": 1,
+        "episode": 144
+      },
+      {
+        "id": "bleach_kai_1:1:145",
+        "title": "Episodio 145",
+        "season": 1,
+        "episode": 145
+      },
+      {
+        "id": "bleach_kai_1:1:146",
+        "title": "Episodio 146",
+        "season": 1,
+        "episode": 146
+      },
+      {
+        "id": "bleach_kai_1:1:147",
+        "title": "Episodio 147",
+        "season": 1,
+        "episode": 147
+      },
+      {
+        "id": "bleach_kai_1:1:148",
+        "title": "Episodio 148",
+        "season": 1,
+        "episode": 148
+      },
+      {
+        "id": "bleach_kai_1:1:149",
+        "title": "Episodio 149",
+        "season": 1,
+        "episode": 149
+      },
+      {
+        "id": "bleach_kai_1:1:150",
+        "title": "Episodio 150",
+        "season": 1,
+        "episode": 150
+      },
+      {
+        "id": "bleach_kai_1:1:151",
+        "title": "Episodio 151",
+        "season": 1,
+        "episode": 151
+      },
+      {
+        "id": "bleach_kai_1:1:152",
+        "title": "Episodio 152",
+        "season": 1,
+        "episode": 152
+      },
+      {
+        "id": "bleach_kai_1:1:153",
+        "title": "Episodio 153",
+        "season": 1,
+        "episode": 153
+      },
+      {
+        "id": "bleach_kai_1:1:154",
+        "title": "Episodio 154",
+        "season": 1,
+        "episode": 154
+      },
+      {
+        "id": "bleach_kai_1:1:155",
+        "title": "Episodio 155",
+        "season": 1,
+        "episode": 155
+      },
+      {
+        "id": "bleach_kai_1:1:156",
+        "title": "Episodio 156",
+        "season": 1,
+        "episode": 156
+      },
+      {
+        "id": "bleach_kai_1:1:157",
+        "title": "Episodio 157",
+        "season": 1,
+        "episode": 157
+      },
+      {
+        "id": "bleach_kai_1:1:158",
+        "title": "Episodio 158",
+        "season": 1,
+        "episode": 158
+      },
+      {
+        "id": "bleach_kai_1:1:159",
+        "title": "Episodio 159",
+        "season": 1,
+        "episode": 159
+      },
+      {
+        "id": "bleach_kai_1:1:160",
+        "title": "Episodio 160",
+        "season": 1,
+        "episode": 160
+      },
+      {
+        "id": "bleach_kai_1:1:161",
+        "title": "Episodio 161",
+        "season": 1,
+        "episode": 161
+      },
+      {
+        "id": "bleach_kai_1:1:162",
+        "title": "Episodio 162",
+        "season": 1,
+        "episode": 162
+      },
+      {
+        "id": "bleach_kai_1:1:163",
+        "title": "Episodio 163",
+        "season": 1,
+        "episode": 163
+      },
+      {
+        "id": "bleach_kai_1:1:164",
+        "title": "Episodio 164",
+        "season": 1,
+        "episode": 164
+      },
+      {
+        "id": "bleach_kai_1:1:165",
+        "title": "Episodio 165",
+        "season": 1,
+        "episode": 165
+      },
+      {
+        "id": "bleach_kai_1:1:166",
+        "title": "Episodio 166",
+        "season": 1,
+        "episode": 166
+      },
+      {
+        "id": "bleach_kai_1:1:167",
+        "title": "Episodio 167",
+        "season": 1,
+        "episode": 167
+      },
+      {
+        "id": "bleach_kai_1:1:168",
+        "title": "Episodio 168",
+        "season": 1,
+        "episode": 168
+      },
+      {
+        "id": "bleach_kai_1:1:169",
+        "title": "Episodio 169",
+        "season": 1,
+        "episode": 169
+      },
+      {
+        "id": "bleach_kai_1:1:170",
+        "title": "Episodio 170",
+        "season": 1,
+        "episode": 170
+      },
+      {
+        "id": "bleach_kai_1:1:171",
+        "title": "Episodio 171",
+        "season": 1,
+        "episode": 171
+      },
+      {
+        "id": "bleach_kai_1:1:172",
+        "title": "Episodio 172",
+        "season": 1,
+        "episode": 172
+      },
+      {
+        "id": "bleach_kai_1:1:173",
+        "title": "Episodio 173",
+        "season": 1,
+        "episode": 173
+      },
+      {
+        "id": "bleach_kai_1:1:174",
+        "title": "Episodio 174",
+        "season": 1,
+        "episode": 174
+      },
+      {
+        "id": "bleach_kai_1:1:175",
+        "title": "Episodio 175",
+        "season": 1,
+        "episode": 175
+      },
+      {
+        "id": "bleach_kai_1:1:176",
+        "title": "Episodio 176",
+        "season": 1,
+        "episode": 176
+      },
+      {
+        "id": "bleach_kai_1:1:177",
+        "title": "Episodio 177",
+        "season": 1,
+        "episode": 177
+      },
+      {
+        "id": "bleach_kai_1:1:178",
+        "title": "Episodio 178",
+        "season": 1,
+        "episode": 178
+      }
+    ]
+  }
+}

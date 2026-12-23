@@ -1,0 +1,24 @@
+{
+  "id": "com.nuvio.github.bleachkai",
+  "version": "1.0.0",
+  "name": "Bleach Kai (Archive.org)",
+  "description": "Bleach Kai 1080p Sub ES (Episodios 01-178 en orden correcto)",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "series"
+  ],
+  "idPrefixes": [
+    "bleach_kai_1"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "bleach_kai_catalog",
+      "name": "Bleach Kai"
+    }
+  ]
+}
